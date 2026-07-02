@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hoang Dac Anh - Lien he</title>
+<meta
+name="description"
+content="Lien he voi Hoang Dac Anh thong qua form lien he, email va cac kenh lien lac de trao doi hoc tap va cong viec.">
+</head>
+
+<header>
+    <h1>Lien he</h1>
+</header>
+
+<nav>
+    <a href="index1.html">Trang chu</a>
+    <a href="about.html">Gioi thieu</a>
+    <a href="contact.html">Lien he</a>
+</nav>
+
+<main>
+
+<section>
+
+<h2>Lien he</h2>
+
+<form>
+
+    <fieldset>
+
+    <legend>Thong tin ca nhan</legend>
+
+    <label for="hoten">
+        Ho va ten:
+    </label>
+
+    <br>
+
+    <input
+        type="text"
+        id="hoten"
+        name="hoten"
+        required
+        minlength="2">
+
+    <br><br>
+
+    <label for="email">
+        Email:
+    </label>
+
+    <br>
+
+    <input
+        type="email"
+        id="email"
+        name="email"
+        required>
+
+    <br><br>
+
+    <label for="phone">
+        Dien thoai:
+    </label>
+
+    <br>
+    <br><br>
+
+<label for="birthday">
+    Ngay sinh:
+</label>
+
+
+<br>
+
+<input
+    type="date"
+    id="birthday">
+    <br><br>
+
+<label for="school">
+    Truong dai hoc:
+</label>
+
+<br>
+
+<input
+    list="schools"
+    id="school">
+
+<datalist id="schools">
+
+    <option value="Dai hoc Bach Khoa">
+
+    <option value="Dai hoc Cong Nghiep">
+
+    <option value="Dai hoc Su Pham Ky Thuat">
+
+    <option value="Dai hoc Khoa Hoc Tu Nhien">
+
+</datalist>
+
+    <input
+        type="tel"
+        id="phone"
+        name="phone"
+        pattern="[0-9]{10,11}">
+
+</fieldset>
+<fieldset>
+
+<legend>Noi dung lien he</legend>
+
+<label for="kenh">
+    Kenh lien he:
+</label>
+
+<br>
+
+<select id="kenh">
+
+    <option>Email</option>
+
+    <option>Phone</option>
+
+    <option>Zalo</option>
+
+</select>
+
+<br><br>
+
+<p>Kenh uu tien:</p>
+
+<input type="radio"
+       id="r1"
+       name="contact">
+
+<label for="r1">
+    Email
+</label>
+
+<br>
+
+<input type="radio"
+       id="r2"
+       name="contact">
+
+<label for="r2">
+    Phone
+</label>
+
+<br>
+
+<input type="radio"
+       id="r3"
+       name="contact">
+
+<label for="r3">
+    Zalo
+</label>
+
+<br><br>
+
+<label for="message">
+    Noi dung:
+</label>
+
+<br>
+
+<textarea
+    id="message"
+    rows="5"
+    required
+    minlength="10">
+</textarea>
+
+<br><br>
+
+<input
+    type="checkbox"
+    id="agree"
+    required>
+
+<label for="agree">
+    Dong y gui thong tin
+</label>
+
+</fieldset>
+<br>
+
+<button type="submit">
+    Gui
+</button>
+
+<button type="reset">
+    Xoa
+</button>
+
+</form>
+
+</section>
+
+</main>
+
+<footer>
+
+    <address>
+        Email:
+        <a href="mailto:hoangdacanh@gmail.com">
+            hoangdacanh@gmail.com
+        </a>
+    </address>
+
+    <p>&copy; 2026 Hoang Dac Anh</p>
+     
+    <p>
+    Cap nhat lan cuoi:
+    <time datetime="2026-06-01">
+        01/06/2026
+    </time>
+</p>
+   
+</footer>
+
+</body>
+</html>
