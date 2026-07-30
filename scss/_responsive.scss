@@ -1,0 +1,45 @@
+@use 'variables' as *;
+
+/* Tablet (min-width: 768px) */
+@media (min-width: 768px) {
+    .page-layout {
+        grid-template-columns: 240px 1fr;
+        grid-template-areas: "sidebar main";
+    }
+    
+    .sidebar {
+        display: block;
+        grid-area: sidebar;
+        position: sticky;
+        top: 80px; /* offset for sticky navbar */
+    }
+
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+    }
+}
+
+/* Desktop (min-width: 1024px) */
+@media (min-width: 1024px) {
+    .page-layout {
+        grid-template-columns: 280px 1fr;
+    }
+}
+
+/* Mobile Landscape Hero Adjustment */
+@media (max-width: 767px) and (orientation: landscape) {
+    .hero {
+        min-height: 250px;
+        padding: $spacing;
+        flex-direction: row;
+        justify-content: space-around;
+        text-align: left;
+        
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0;
+        }
+    }
+}

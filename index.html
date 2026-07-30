@@ -9,52 +9,55 @@
       name="description"
       content="Tim hieu trang chu cua Hoang Dac Anh, sinh vien Cong nghe thong tin voi thong tin ca nhan, so thich va muc tieu hoc tap."
     >
-    <link rel="stylesheet" href="css/styles.css"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
   </head>
   
   <body>
     <header>
-      <nav>
-        <a href="/about.html">Gioi thieu</a>
-        <a href="/contact.html">Lien he</a>
-        <a href="https://github.com/"
-          target="_blank"
-          rel="noopener"
-          id="github-link"
-        >
-          GitHub
-        </a>
-      </nav>
-      <h1>Hoang Dac Anh</h1>
-      <p>Sinh vien nganh Cong nghe thong tin</p>
+      <div class="navbar">
+        <div class="logo">Hoang Dac Anh</div>
+        <nav class="nav-links">
+          <a href="/about.html">Gioi thieu</a>
+          <a href="/contact.html">Lien he</a>
+          <a href="https://github.com/" target="_blank" rel="noopener" id="github-link">GitHub</a>
+        </nav>
+      </div>
     </header>
 
     <main>
-      <section>
-        <h2>Thong tin ca nhan</h2>
-        <p>Toi ten Hoang Dac Anh.</p>
+      <section class="hero">
+        <h1>Hoang Dac Anh</h1>
+        <p>Sinh vien nganh Cong nghe thong tin</p>
+        <a href="/about.html" class="btn-primary">Tim hieu them</a>
       </section>
 
-      <section>
-        <h2>So thich</h2>
-        <p>Nghe nhac, lap trinh va da bong.</p>
-      </section>
+      <div class="cards-grid">
+        <div class="card">
+          <h2>Thong tin ca nhan</h2>
+          <p>Toi ten Hoang Dac Anh.</p>
+        </div>
+        <div class="card">
+          <h2>Ky nang</h2>
+          <p>HTML, CSS, JavaScript</p>
+        </div>
+        <div class="card">
+          <h2>So thich</h2>
+          <p>Lap trinh, doc sach, the thao</p>
+        </div>
+      </div>
     </main>
 
     <footer>
-      <address>
-        Email:
-        <a href="mailto:hoangdacanh@gmail.com"> hoangdacanh@gmail.com </a>
-      </address>
-
-      <p>&copy; 2026 Hoang Dac Anh</p>
-
-    <p>
-    Cap nhat lan cuoi:
-    <time datetime="2026-06">
-        01/06/2026
-    </time>
-</p>
+      <div class="footer-left">
+        <p>&copy; 2026 Hoang Dac Anh</p>
+      </div>
+      <div class="footer-right">
+        <address>
+          Email: <a href="mailto:hoangdacanh@gmail.com"> hoangdacanh@gmail.com </a>
+        </address>
+        <p>Cap nhat lan cuoi: <time datetime="2026-06">01/06/2026</time></p>
+      </div>
     </footer>
   </body>
 </html>

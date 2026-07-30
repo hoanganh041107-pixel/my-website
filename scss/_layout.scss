@@ -1,0 +1,186 @@
+@use 'variables' as *;
+@use 'components' as *;
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: $spacing ($spacing * 2);
+    background: $color-primary;
+    color: $color-light;
+    box-shadow: $shadow;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    .logo {
+        font-weight: 700;
+        font-size: 1.25rem;
+        letter-spacing: -0.025em;
+    }
+
+    .nav-links {
+        a {
+            color: rgba($color-light, 0.8);
+            margin-left: $spacing * 1.5;
+            font-weight: 500;
+
+            &:hover {
+                color: $color-light;
+            }
+        }
+    }
+}
+
+.hero {
+    @include flex-center(column);
+    min-height: 400px;
+    background: linear-gradient(135deg, $color-primary 0%, #1e40af 100%);
+    color: $color-light;
+    text-align: center;
+    padding: $spacing * 3;
+    margin-bottom: $spacing * 3;
+    border-radius: $radius;
+    box-shadow: $shadow;
+
+    h1 {
+        font-size: 2.5rem;
+        font-weight: 800;
+        margin-bottom: $spacing * 0.5;
+        letter-spacing: -0.05em;
+    }
+
+    p {
+        font-size: 1.125rem;
+        opacity: 0.9;
+        margin-bottom: $spacing;
+    }
+}
+
+.page-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "main";
+    gap: $spacing * 2;
+    max-width: 1100px;
+    margin: ($spacing * 2) auto;
+    padding: 0 $spacing;
+
+    main {
+        grid-area: main;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+}
+
+.sidebar {
+    display: none;
+    background: $color-light;
+    padding: $spacing * 1.5;
+    border-radius: $radius;
+    align-self: start;
+    box-shadow: $shadow;
+    border: 1px solid $color-border;
+    
+    h3 {
+        margin-bottom: $spacing;
+        color: $color-primary;
+        font-weight: 600;
+    }
+
+    ul {
+        list-style: none;
+        
+        li {
+            margin-bottom: $spacing * 0.5;
+            
+            a {
+                display: block;
+                padding: ($spacing * 0.5) ($spacing * 0.75);
+                border-radius: $radius / 2;
+                color: $color-secondary;
+                
+                &:hover {
+                    background: $color-bg;
+                    color: $color-primary;
+                }
+            }
+        }
+    }
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: $spacing * 1.5;
+    
+    .card {
+        @include card-style();
+        
+        h2 {
+            font-size: 1.25rem;
+            margin-bottom: $spacing * 0.5;
+            color: $color-primary;
+            font-weight: 600;
+        }
+    }
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: $spacing;
+    margin-top: $spacing;
+
+    .skill-card {
+        @include card-style();
+        padding: $spacing;
+        text-align: center;
+        font-weight: 600;
+        color: $color-secondary;
+        font-size: 1.125rem;
+    }
+}
+
+/* Base sections and footer */
+main:not(.page-layout main) {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: ($spacing * 2) $spacing;
+}
+
+section {
+    margin-bottom: $spacing * 3;
+    
+    h2 {
+        font-size: 1.75rem;
+        margin-bottom: $spacing;
+        color: $color-text;
+        letter-spacing: -0.025em;
+    }
+}
+
+footer {
+    background: $color-text;
+    color: rgba($color-light, 0.7);
+    padding: ($spacing * 2) ($spacing * 2);
+    display: flex;
+    flex-direction: column;
+    gap: $spacing;
+    align-items: center;
+    text-align: center;
+    margin-top: $spacing * 4;
+
+    .footer-left {
+        p { margin: 0; }
+    }
+
+    .footer-right {
+        a {
+            color: $color-light;
+            font-weight: 500;
+            &:hover { color: $color-primary; }
+        }
+    }
+}

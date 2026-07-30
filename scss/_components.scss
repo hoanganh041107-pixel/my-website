@@ -1,0 +1,49 @@
+@use 'variables' as *;
+
+@mixin flex-center($direction: row) {
+    display: flex;
+    flex-direction: $direction;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin card-style() {
+    background: $color-light;
+    padding: $spacing * 1.5;
+    border-radius: $radius;
+    box-shadow: $shadow;
+    border: 1px solid $color-border;
+    transition: $transition;
+
+    &:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    }
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: ($spacing * 0.75) ($spacing * 1.5);
+    background: $color-light;
+    color: $color-primary;
+    border-radius: $radius;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: $spacing;
+    transition: $transition;
+    box-shadow: $shadow-sm;
+
+    &:hover {
+        background: $color-primary;
+        color: $color-light;
+        box-shadow: $shadow;
+    }
+}
+
+.highlight {
+    background: #fef3c7;
+    padding: ($spacing * 0.25) ($spacing * 0.5);
+    border-radius: $radius / 2;
+    font-weight: 500;
+    color: #92400e;
+}
